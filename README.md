@@ -4,7 +4,7 @@ A South African data science project that predicts tomorrow's load-shedding
 risk and estimates the cost to a business — with a break-even analysis for
 backup power.
 
-**🔗 Live demo:** _add your Streamlit URL here after deployment_
+**🔗 Live demo:** https://load-shedding-impact-7hrdha3wrvnhc4dvskb9yp.streamlit.app
 
 ## Problem
 
